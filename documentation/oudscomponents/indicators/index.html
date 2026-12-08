@@ -37,13 +37,13 @@ OUDSLinearProgressIndicator(status: .info, helperText: "Processing…", helperTe
     }
 </code></pre><h3>Draw skeletons</h3><p>It is possible to define a skeleton using <a href="../oudsskeleton/index.html"><code>OUDSSkeleton</code></a> and a frame.</p><pre class="swift"><code>    VStack {
         // Heading skeleton
-        OUDSSkeleton(securityMargin: true).frame(width: 180, height: 48)
+        OUDSSkeleton().frame(width: 180, height: 48)
 
         // Body skeleton
-        OUDSSkeleton(securityMargin: true).frame(width: 300, height: 150)
+        OUDSSkeleton().frame(width: 300, height: 150)
 
         // Footer skeleton
-        OUDSSkeleton(securityMargin: true).frame(width: 180, height: 54)
+        OUDSSkeleton().frame(width: 180, height: 54)
     }
 </code></pre><h3>Prepare Views for skeleton layout</h3><p>The <code>skeleton</code> helper applies skeleton on top of a View; the skeleton layout will be rendered with <code>showSkeleton(isVisible:)</code>.</p><pre class="swift"><code>    var body: some View {
         VStack(spacing: 20) {
